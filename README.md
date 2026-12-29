@@ -1,6 +1,7 @@
 # meta-webhook
 
 [![CI](https://github.com/M2-Labor/snippet_meta-webhook/actions/workflows/ci.yml/badge.svg)](https://github.com/M2-Labor/snippet_meta-webhook/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-12%20passed-brightgreen)
 
 Receptor de webhook da **Meta (WhatsApp Cloud API)**: handshake `GET` de
 verificação, validação da assinatura `X-Hub-Signature-256` (HMAC-SHA256 do
